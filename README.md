@@ -29,7 +29,7 @@ Internet → CloudFront Distribution → S3 Bucket (Static Website)
 ## 📁 Project Structure
 
 ```
-day14/
+Static_Website_s3/
 ├── main.tf              # Main Terraform configuration
 ├── variables.tf         # Input variables
 ├── outputs.tf           # Output values
