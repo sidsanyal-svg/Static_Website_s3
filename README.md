@@ -33,7 +33,7 @@ Static_Website_s3/
 ├── main.tf              # Main Terraform configuration
 ├── variables.tf         # Input variables
 ├── outputs.tf           # Output values
-├── README.md            # This file
+├── README.md            # Complete details of the project
 └── www/                 # Website source files
     ├── index.html       # Main HTML page
     ├── style.css        # Stylesheet
