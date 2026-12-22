@@ -77,7 +77,7 @@ Static_Website_s3/
 ### 1. Initialize Terraform
 
 ```bash
-cd lessons/day14
+cd Static_Website_s3
 terraform init
 ```
 
@@ -100,7 +100,7 @@ Type `yes` when prompted to confirm deployment.
 After deployment completes, Terraform will output the CloudFront URL:
 
 ```
-website_url = "https://d123xyz.cloudfront.net"
+website_url = "https://d18761avzi471s.cloudfront.net"
 ```
 
 ---
